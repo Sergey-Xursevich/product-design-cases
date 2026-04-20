@@ -1,10 +1,10 @@
 {
-  "name": "travel-saas-portfolio",
+  "name": "product-design-cases",
   "description": "Visual case studies portfolio showcasing product design & senior development work on a B2C travel SaaS for airport security automation",
   "private": true,
   "version": "0.0.1",
   "type": "module",
-  "homepage": "https://yourusername.github.io/product-design-cases",
+  "homepage": "https://sergey-xursevich.github.io/product-design-cases",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
