@@ -1,6 +1,7 @@
 import Hero from './components/Hero'
 import CaseStudy from './components/CaseStudy'
 import CTA from './components/CTA'
+import { videos } from './assets/videos'
 
 function App() {
   const cases = [
@@ -20,7 +21,7 @@ function App() {
         { title: 'Async availability check', desc: 'Real-time API validation shows pricing OR beautiful unavailable modal' },
         { title: 'Airline selection', desc: 'For airports where FastTrack is airline-specific' }
       ],
-      video: '/assets/case1.mp4'
+      video: videos.case1
     },
     {
       id: 2,
@@ -39,7 +40,7 @@ function App() {
         { title: 'Discount layers', desc: 'Marketing discount % + coupon discounts (flat or %) applied transparently' },
         { title: 'Locale-aware format', desc: 'Display prices in proper currency symbol and formatting per user region' }
       ],
-      video: '/assets/case2.mp4'
+      video: videos.case2
     },
     {
       id: 3,
@@ -60,7 +61,7 @@ function App() {
         { title: 'Smart HTML reports', desc: 'Dynamically builds darkmode email with dashboard stats, color-coded health badges, and interactive charts' },
         { title: 'Multi-recipient delivery', desc: 'Sends rich HTML reports via SMTP to QA, DevOps, and leadership — no manual copying needed' }
       ],
-      video: '/assets/case3.mp4'
+      video: videos.case3
     },
     {
       id: 4,
@@ -80,7 +81,7 @@ function App() {
         { title: 'Passenger counter', desc: 'Interactive +/- buttons for passenger selection' },
         { title: 'Conditional steps', desc: 'Skip steps based on booking type (airline vs. retail)' }
       ],
-      video: '/assets/case4.mp4'
+      video: videos.case4
     },
     {
       id: 5,
@@ -124,7 +125,7 @@ function App() {
           desc: 'Every step tracked via AppFlyer events (imports attempted, methods selected, verification completed). Failed imports logged with error codes. Team can debug from analytics dashboard and proactively reach out to stuck users.'
         }
       ],     
-      video: '/assets/case5.mp4'
+      video: videos.case5
     }
   ]
 
